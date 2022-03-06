@@ -1,3 +1,5 @@
+# もやしのレシピブクマWiki
+
 ## はじめに
 
 このWikiはもやし（ [@moya_moya_ch](https://twitter.com/moya_moya_ch) ）がよく作っている料理のブックマークです。
