@@ -1,0 +1,38 @@
+## はじめに
+
+このWikiはもやし（ [@moya_moya_ch](https://twitter.com/moya_moya_ch) ）がよく作っている料理のブックマークです。
+
+ネットにない、自分独自で作っているメニューもメモしています。
+
+## ブクマしたレシピ一覧
+
+| 料理名 | サイト・サービス名 |
+|-----|-----|
+| [ちゃんぽん](https://ameblo.jp/syunkon/entry-12591917416.html)  | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
+| [パスタを茹でる](https://twitter.com/syunkon0507/status/1127166630981562368)  |  [山本ゆりさんのTwitter](https://twitter.com/syunkon0507/)  |
+| [キーマカレー](https://ameblo.jp/syunkon/entry-11544326840.html) | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
+| [餃子の皮でピザ](https://ameblo.jp/syunkon/entry-12592883212.html) | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
+| [豚バラ大根](https://mariegohan.com/16775) | [つくりおき食堂](https://mariegohan.com/) |
+| [カルボナーラ](https://mariegohan.com/10941) | [つくりおき食堂](https://mariegohan.com/) |
+| [豚丼](https://mariegohan.com/10373) | [つくりおき食堂](https://mariegohan.com/) |
+| [ピラフ](https://www.kurashiru.com/recipes/ce0c5952-8881-4cb0-97fd-48cedd809198) | [クラシル](https://www.kurashiru.com/) |
+| [鶏肉とレンコンの味噌炒め](https://www.kurashiru.com/recipes/c9899d55-f64d-4d40-a121-12215e0d401d) | [クラシル](https://www.kurashiru.com/) |
+| [豚バラ肉と白菜のミルフィーユ鍋](https://www.kurashiru.com/recipes/d2228b48-df35-4176-907f-a29d597e0d90) | [クラシル](https://www.kurashiru.com/) |
+| [白菜とちくわの煮物](https://www.kurashiru.com/recipes/c9899d55-f64d-4d40-a121-12215e0d401d) | [クラシル](https://www.kurashiru.com/) |
+| [白菜とさつまいもの豆乳クリームシチュー](https://www.kurashiru.com/recipes/4b3ae623-83bf-4454-b09e-3804a56acf49) | [クラシル](https://www.kurashiru.com/) |
+| [さつまあげと大根の煮物](https://www.kurashiru.com/recipes/cd674f24-2527-4f38-8486-a50438e2b1c6) | [クラシル](https://www.kurashiru.com/) |
+| [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
+| [片栗粉でクリームパスタ](https://cookpad.com/recipe/2918704) | [クックパッド](https://cookpad.com/) |
+| [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
+| [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
+
+## 自分がよく作る料理
+
+* やきそば
+* やきうどん
+* 野菜炒め
+* 味噌汁
+
+## 料理に関するブログ（[もやライフ](https://moya-life.com/)）
+
+[毎日料理を続けるための、わたしの食材管理テクニック（2022年3月版）](https://moya-life.com/archives/555)
