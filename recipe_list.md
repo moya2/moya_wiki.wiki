@@ -26,7 +26,6 @@
 | [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
 | [片栗粉でクリームパスタ](https://cookpad.com/recipe/2918704) | [クックパッド](https://cookpad.com/) |
 | [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
-| [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
 
 ## 自分がよく作る料理
 
