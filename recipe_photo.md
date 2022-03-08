@@ -8,5 +8,9 @@
 ## 写真
 
 ### スパニッシュオムレツ
-
-![タッパで雑に混ぜます。たまごの数もノリで決めています。](https://moya-life.com/wp-content/uploads/%E3%82%AA%E3%83%A0%E3%83%AC%E3%83%84_01.jpg “タッパで雑に混ぜます。たまごの数もノリで決めています。”)
+<p>
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
+</p>
