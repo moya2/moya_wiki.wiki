@@ -9,8 +9,7 @@
 
 ### スパニッシュオムレツ
 <p>
-<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
-<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
-<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
-<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="20%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="30%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="30%">
+<img src="https://user-images.githubusercontent.com/63238642/157252331-2dbaf616-f766-4716-891b-b807d41c7139.jpeg" width="30%">
 </p>
