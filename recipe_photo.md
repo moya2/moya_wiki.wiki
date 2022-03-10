@@ -47,3 +47,17 @@
 <a href="https://user-images.githubusercontent.com/63238642/157581817-9ca7b8f4-9be3-4575-9754-9de478930d41.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157581817-9ca7b8f4-9be3-4575-9754-9de478930d41.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/157581820-0f596bbb-9dd1-4871-b602-c5d6e1c4046f.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157581820-0f596bbb-9dd1-4871-b602-c5d6e1c4046f.jpeg" width="32%"></a>
 </p>
+
+---
+
+### ミートソース
+
+ひき肉の量をメモするときは、ラップを二重にしましょう。解凍したときに水分でインクが負けます。野菜のみじんぎりはブレンダーのときもあれば、自力で
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585432-813ad2a6-362c-4efb-97cb-116772727a0a.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585432-813ad2a6-362c-4efb-97cb-116772727a0a.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585436-5fba1774-bcb5-4b36-914d-6734aa730cfa.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585436-5fba1774-bcb5-4b36-914d-6734aa730cfa.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg" width="32%"></a>
+</p>
