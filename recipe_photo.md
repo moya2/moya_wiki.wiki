@@ -9,6 +9,12 @@
 
 ## 写真
 
+* [スパニッシュオムレツ](#スパニッシュオムレツ)
+* [フレンチトースト](#フレンチトースト)
+* [ちゃんぽん](#ちゃんぽん)
+* [ミートソース](#ミートソース)
+* [フライパンで餃子](#フライパンで餃子)
+
 ### スパニッシュオムレツ
 
 全然焼くのうまくいかなくて、お皿にだす→ひっくり返して焼き直すって作業を増やしました。IHコンロを使っているのですが、ガスコンロならうまくいくんでしょうか？こんなに手間がかかるのなら、卵焼きにしたほうが簡単だったような気もします。。
@@ -61,3 +67,25 @@
 <a href="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg" width="32%"></a>
 </p>
+
+---
+
+### フライパンで餃子
+
+子供をみながら料理する日々で、餃子を包むなんてわたしは絶対にやりたくありません。それでも餃子を家で食べれないか？と調べていたら、クラシルさんがレシピをだしてくれていました。ありがとう、クラシル。アプリも使ってます。
+
+#### このレシピのメリット
+包んだ餃子を置く場所がいらない、包む工程がないので手間がかなり減る、１回で焼ける
+
+#### このレシピのデメリット
+小分けにしづらい、パリッと焼けることはない（はず）、包まれていない分、ひき肉がボロボロと落ちるので食べづらい
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585432-813ad2a6-362c-4efb-97cb-116772727a0a.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585432-813ad2a6-362c-4efb-97cb-116772727a0a.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585436-5fba1774-bcb5-4b36-914d-6734aa730cfa.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585436-5fba1774-bcb5-4b36-914d-6734aa730cfa.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585445-49793b76-c207-430d-9444-baeaa0eb9549.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585450-04ff31a9-754c-406e-865a-48fcf07ffbf0.jpeg" width="32%"></a>
+</p>
+
+---
