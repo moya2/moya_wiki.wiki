@@ -35,6 +35,8 @@
 | [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
 | [自宅で簡単ミートソース](https://www.kurashiru.com/recipes/0c0c4f70-b739-4c1d-b03b-90075467e493)  | [クラシル](https://www.kurashiru.com/) |
 | [フライパンで餃子](https://www.kurashiru.com/recipes/1af9bf23-cb65-4b00-a369-f02c4cce32ef)  | [クラシル](https://www.kurashiru.com/) |
+| [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
+| [ミートソース](https://www.kurashiru.com/recipes/0c0c4f70-b739-4c1d-b03b-90075467e493)  | [クラシル](https://www.kurashiru.com/) |
 
 ## 自分がよく作る料理
 
