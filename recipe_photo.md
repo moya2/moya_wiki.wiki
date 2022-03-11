@@ -15,6 +15,12 @@
 * [ミートソース](#ミートソース)
 * [フライパンで餃子](#フライパンで餃子)
 * [鶏肉とレンコンの味噌炒め](#鶏肉とレンコンの味噌炒め)
+* [茄子の肉巻き](#茄子の肉巻き)
+* [片栗粉でクリームパスタ](#片栗粉でクリームパスタ)
+* [豚丼](#豚丼)
+* [炊飯器でピラフ](#炊飯器でピラフ)
+* [ネギと鶏肉の鍋](#ネギと鶏肉の鍋)
+* [餃子の皮でつくるピザ](#餃子の皮でつくるピザ)
 
 ### スパニッシュオムレツ
 
@@ -128,3 +134,52 @@
 
 --- 
 
+### 豚丼
+
+#### フライパンを使わずに済ませたい
+この豚丼を作ってから、かなり時間がたったタイミングで記事にしているのであまり記憶がありません。いまとなっては「[まりえさんのレシピ](https://mariegohan.com/10373)」があるのに、なぜフライパンを使うレシピを選んだのだろう・・と不思議でなりません。
+※味はもちろん美味しかったですよ。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157900734-e5ffab83-14cf-4a02-906a-e6aeb77482e4.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157900734-e5ffab83-14cf-4a02-906a-e6aeb77482e4.jpeg" width="32%"></a>
+</p>
+
+---
+
+### 炊飯器でピラフ
+
+#### 本当に炊飯器でピラフができた！
+
+まさか炊飯器でピラフができるとは思いませんでした。とっても美味しくて、モリモリ食べられます。一升炊きの炊飯器なら倍の量の4合作り、残りを冷凍ストックできますね。5号炊きでも倍の量でできるかもしれませんが、吹きこぼれないか怖いところです。野菜のみじんぎりは自分で作った冷凍ストックです。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157901197-384b04de-15cf-4e3f-b95a-eb3d0ebaacaa.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157901197-384b04de-15cf-4e3f-b95a-eb3d0ebaacaa.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157901210-1ee528b2-f571-40f8-ba95-83fdde3f557b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157901210-1ee528b2-f571-40f8-ba95-83fdde3f557b.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157901223-28085026-f1c9-4bd0-83c6-002703928028.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157901223-28085026-f1c9-4bd0-83c6-002703928028.jpeg" width="32%"></a>
+</p>
+
+--- 
+
+### ネギと鶏肉の鍋
+
+これは、恐らくもう作りません。なぜかというと、繊維質な食材が多すぎるからです。もちろんこれは私の好みの話で、それ以外の理由はありません。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157902009-143aacdf-f442-404e-af18-e7381513c040.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902009-143aacdf-f442-404e-af18-e7381513c040.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902031-32c00506-5644-4a2f-acf9-0ba3d0c1aeef.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902031-32c00506-5644-4a2f-acf9-0ba3d0c1aeef.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902035-bb112ffa-4fb8-4da4-84ed-c71815c3e67a.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902035-bb112ffa-4fb8-4da4-84ed-c71815c3e67a.jpeg" width="32%"></a>
+</p>
+
+--- 
+
+### 餃子の皮でつくるピザ
+
+ジャガイモはしっかり加熱しましょう。私が作ったときは、おそらくレシピ通りに加熱しなかったんだと思います。食べたときに少しだけジャガイモが固かったです。それ以外はまったく不満なく、ひとりでかじりついて美味しく食べられました。パリパリです。山本ゆり神さまには本当にお世話になっています。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157902904-28a6ed21-1c0f-4406-aa67-b73433f034ce.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902904-28a6ed21-1c0f-4406-aa67-b73433f034ce.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902919-76ac9548-56f9-44a0-8a5e-958c60a323b6.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902919-76ac9548-56f9-44a0-8a5e-958c60a323b6.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902923-435f64bc-5281-4c40-89a2-af713f31cc4b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902923-435f64bc-5281-4c40-89a2-af713f31cc4b.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg" width="32%"></a>
+</p>
