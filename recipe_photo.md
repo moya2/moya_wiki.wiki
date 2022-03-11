@@ -59,7 +59,7 @@
 
 ### ミートソース
 
-ひき肉の量をメモするときは、ラップを二重にしましょう。解凍したときに水分でインクが負けます。野菜のみじんぎりはブレンダーのときもあれば、自力で
+ひき肉の量をメモするときは、ラップを二重にしましょう。解凍したときに水分でインクが負けます。野菜のみじんぎりはブレンダーのときもあれば、自力で作る場合もあります。
 
 <p>
 <a href="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157585424-f1022b66-dc96-4690-be55-2308d2bb4d48.jpeg" width="32%"></a>
@@ -97,3 +97,34 @@
 <p>
 <a href="https://user-images.githubusercontent.com/63238642/157690305-2b3d2ed6-8276-4850-b6d6-56c00d54330d.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157690305-2b3d2ed6-8276-4850-b6d6-56c00d54330d.jpeg" width="32%"></a>
 </p>
+
+---
+
+### 茄子の肉巻き
+
+#### 油っぽさには気をつけて
+おいしかった。茄子をめちゃくちゃ嫌いな人は無理だろうけど、そうでもないひとはいけるはず。私はお味噌汁でしか茄子食べれないと思ってたけど、これならいけた。美味しくて食べ過ぎて豚バラの油で胃もたれした(　˙-˙　)
+
+西友がやっていた「[大人の野菜嫌いを克服させるプロジェクト](https://www.seiyu.co.jp/campaign/wlv/recipe/eggplant2/)」のレシピです。わたしはピーマンが大嫌いで、ここに掲載されているレシピでも無理だろうな・・と思っています。ごめんなさい。みじん切りになっているチャーハンに入っていても苦味を感じるのです。。なので、ハンバーグやミートソースでごく稀に食べる努力をしています。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157893486-95d576cc-36d2-4ccd-aa35-b07d3c135817.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157893486-95d576cc-36d2-4ccd-aa35-b07d3c135817.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157893496-9a0e5e90-7d54-4929-8d5c-ba9d6de83337.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157893496-9a0e5e90-7d54-4929-8d5c-ba9d6de83337.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157893500-2808b1aa-1967-4d21-963c-629b2833c654.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157893500-2808b1aa-1967-4d21-963c-629b2833c654.jpeg" width="32%"></a>
+</p>
+
+--- 
+
+### 片栗粉でクリームパスタ
+
+#### 小分けの食材を買えばもっと手軽に作れる
+片栗粉と牛乳を混ぜて、パスタを茹でて、フライパンで混ぜるだけ！！美味しかった！冷凍ほうれん草、ちぎった状態のしめじ、切った状態のベーコンを買ってくれば包丁いらずで完成しますね。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/157895029-95677592-ff3c-4c81-9af1-c9ee02c2f2eb.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157895029-95677592-ff3c-4c81-9af1-c9ee02c2f2eb.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157895047-237d259e-4df5-4c28-a289-58da5fc3878a.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157895047-237d259e-4df5-4c28-a289-58da5fc3878a.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/157895058-54d13b13-0eea-4957-8a73-ce94bc12fff7.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157895058-54d13b13-0eea-4957-8a73-ce94bc12fff7.jpeg" width="32%"></a>
+</p>
+
+--- 
+
