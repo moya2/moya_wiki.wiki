@@ -37,6 +37,12 @@
 | [フライパンで餃子](https://www.kurashiru.com/recipes/1af9bf23-cb65-4b00-a369-f02c4cce32ef)  | [クラシル](https://www.kurashiru.com/) |
 | [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
 | [ミートソース](https://www.kurashiru.com/recipes/0c0c4f70-b739-4c1d-b03b-90075467e493)  | [クラシル](https://www.kurashiru.com/) |
+| [ナスの肉巻き](https://www.seiyu.co.jp/campaign/wlv/recipe/eggplant2/)  | [西友 世界一嫌われるレストラン<br>WE LOVE VEGETABLES SEIYU](https://www.seiyu.co.jp/campaign/wlv/?anchor=about) |
+| [片栗粉でクリームパスタ](https://cookpad.com/recipe/2918704)  | [クックパッド](https://cookpad.com/) |
+| [豚丼](https://www.kurashiru.com/recipes/0eaafc63-1bfa-4dce-b926-1df8e97472c8)  | [クラシル](https://www.kurashiru.com/) |
+| [炊飯器でピラフ](https://www.kurashiru.com/recipes/ce0c5952-8881-4cb0-97fd-48cedd809198)  | [クラシル](https://www.kurashiru.com/) |
+| [ネギと鶏肉の鍋](https://www.kurashiru.com/recipes/c046d12c-6326-4715-8fbd-ff732698860f)  | [クラシル](https://www.kurashiru.com/) |
+| [餃子の皮でつくるピザ](https://twitter.com/syunkon0507/status/1254667039794290688?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1254667039794290688%7Ctwgr%5E%7Ctwcon%5Es1_c10&ref_url=https%3A%2F%2Fmoya-life.com%2Farchives%2F447)  | [山本ゆりさんのTwitter](https://twitter.com/syunkon0507/) |
 
 ## 自分がよく作る料理
 
@@ -44,6 +50,7 @@
 * やきうどん
 * 野菜炒め
 * 味噌汁
+* 炒飯
 
 ## 料理に関するブログ（[もやライフ](https://moya-life.com/)）
 
