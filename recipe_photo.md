@@ -21,7 +21,10 @@
 | [鶏肉とレンコンの味噌炒め](#鶏肉とレンコンの味噌炒め) | [茄子の肉巻き](#茄子の肉巻き) |
 | [片栗粉でクリームパスタ](#片栗粉でクリームパスタ) | [豚丼](#豚丼) |
 | [炊飯器でピラフ](#炊飯器でピラフ) | [ネギと鶏肉の鍋](#ネギと鶏肉の鍋) |
-| [餃子の皮でつくるピザ](#餃子の皮でつくるピザ) |  |
+| [餃子の皮でつくるピザ](#餃子の皮でつくるピザ) | [冷やし中華](#冷やし中華) |
+| [手羽元の煮物](#手羽元の煮物) | []() |
+
+---
 
 ### スパニッシュオムレツ
 
@@ -184,6 +187,37 @@
 <a href="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg" width="32%"></a>
 </p>
+
+---
+
+### 豚バラ大根
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/158202271-89cb027a-ef65-4542-9924-58e4300cd127.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158202271-89cb027a-ef65-4542-9924-58e4300cd127.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158202283-1a5fd9a8-2da0-4c7b-8182-95accf8a0535.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158202283-1a5fd9a8-2da0-4c7b-8182-95accf8a0535.jpeg" width="32%"></a>
+</p>
+
+---
+
+### 冷やし中華
+
+参考レシピはありません。きゅうり・トマトをきって、麺を茹でて、たまごを薄焼きにして切って、冷やし中華のタレをかけただけ。数年振りに自分で作ったせいか、とってもおいしかったです。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/158204150-119afb6b-f325-4b67-8bc9-a61f5e906ef9.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158204150-119afb6b-f325-4b67-8bc9-a61f5e906ef9.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158204157-1abcb0bd-ff9e-43dc-b500-de7d7b6cec4b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158204157-1abcb0bd-ff9e-43dc-b500-de7d7b6cec4b.jpeg" width="32%"></a>
+</p>
+
+---
+
+### 手羽元の煮物
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/158204734-78b7319b-140e-4067-9543-2ab4797a532e.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158204734-78b7319b-140e-4067-9543-2ab4797a532e.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158204745-992a92cd-34cd-4665-831b-6a9298cfae10.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158204745-992a92cd-34cd-4665-831b-6a9298cfae10.jpeg" width="32%"></a>
+</p>
+
+---
 
 ## 冷凍ストック写真
 
