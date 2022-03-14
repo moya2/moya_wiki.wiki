@@ -7,7 +7,12 @@
 
 レシピのリンクは[一覧ページ](https://github.com/moya2/recipe/wiki/recipe_list)からどうぞ。
 
-## 写真
+## 目次
+
+* [料理写真](#料理写真)
+* [冷凍ストック写真](#冷凍ストック写真)
+
+## 料理写真
 
 | 料理名（１） | 料理名（２） |
 |-----|-----|
@@ -178,4 +183,24 @@
 <a href="https://user-images.githubusercontent.com/63238642/157902923-435f64bc-5281-4c40-89a2-af713f31cc4b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902923-435f64bc-5281-4c40-89a2-af713f31cc4b.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902924-b381ea45-968b-4f4f-84d1-53f3859d9288.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg"><img src="https://user-images.githubusercontent.com/63238642/157902932-d677d184-9b06-48c8-8a83-cd48e3caa644.jpeg" width="32%"></a>
+</p>
+
+## 冷凍ストック写真
+
+### ブロッコリー
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/158199295-5bbc9831-e7a1-4e6e-821a-815bb8a3c068.png"><img src="https://user-images.githubusercontent.com/63238642/158199295-5bbc9831-e7a1-4e6e-821a-815bb8a3c068.png" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158199316-f833aafd-5936-4ee1-85f4-7d59802f45ae.png"><img src="https://user-images.githubusercontent.com/63238642/158199316-f833aafd-5936-4ee1-85f4-7d59802f45ae.png" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158199319-44059dc1-d3d7-4395-9efe-f204229e1c3c.png"><img src="https://user-images.githubusercontent.com/63238642/158199319-44059dc1-d3d7-4395-9efe-f204229e1c3c.png" width="32%"></a>
+</p>
+
+### ごちゃまぜ
+
+ニンジン、アスパラ、しめじをジップロックにまとめたり、油揚げをビニール袋にいれたり、ひき肉の量をメモしてラップをしたりしました。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/158200829-351043f0-3c24-45ce-9ee0-0b4dfa4b4ef0.png"><img src="https://user-images.githubusercontent.com/63238642/158200829-351043f0-3c24-45ce-9ee0-0b4dfa4b4ef0.png" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158200841-278b74db-1c5b-442d-9d9a-a233c740ff19.png"><img src="https://user-images.githubusercontent.com/63238642/158200841-278b74db-1c5b-442d-9d9a-a233c740ff19.png" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158200846-63307fa5-ab31-4b6b-8ff5-3a62b99a5e4a.png"><img src="https://user-images.githubusercontent.com/63238642/158200846-63307fa5-ab31-4b6b-8ff5-3a62b99a5e4a.png" width="32%"></a>
 </p>
