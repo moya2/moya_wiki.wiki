@@ -43,6 +43,7 @@
 | [炊飯器でピラフ](https://www.kurashiru.com/recipes/ce0c5952-8881-4cb0-97fd-48cedd809198)  | [クラシル](https://www.kurashiru.com/) |
 | [ネギと鶏肉の鍋](https://www.kurashiru.com/recipes/c046d12c-6326-4715-8fbd-ff732698860f)  | [クラシル](https://www.kurashiru.com/) |
 | [餃子の皮でつくるピザ](https://twitter.com/syunkon0507/status/1254667039794290688?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1254667039794290688%7Ctwgr%5E%7Ctwcon%5Es1_c10&ref_url=https%3A%2F%2Fmoya-life.com%2Farchives%2F447)  | [山本ゆりさんのTwitter](https://twitter.com/syunkon0507/) |
+| [ネギと鶏肉の鍋](https://www.kurashiru.com/recipes/c046d12c-6326-4715-8fbd-ff732698860f)  | [クラシル](https://www.kurashiru.com/) |
 
 ## 自分がよく作る料理
 
