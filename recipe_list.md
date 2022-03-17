@@ -46,8 +46,8 @@
 | [手羽元の煮物](https://twitter.com/cheap_yummy/status/1143143003013308416?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1143143003013308416%7Ctwgr%5E%7Ctwcon%5Es1_c10&ref_url=https%3A%2F%2Fmoya-life.com%2Farchives%2F357)  | [はらぺこグリズリーさんのTwitter](https://twitter.com/cheap_yummy/) |
 | [トマトのしらす大葉和え](https://cookien.com/recipe/21054/) | [つくおき](https://cookien.com/) | 
 | [水菜とベーコンのサラダ](https://www.kurashiru.com/recipes/789a774e-3243-4dce-9945-8109a9ba0859) | [クラシル](https://www.kurashiru.com/) | 
+| [川魚の炊き込みご飯](https://www.youtube.com/embed/OH-zu6h6h9I?rel=0) | [カエルおじさんのホビーチャンネル（YouTube）](https://www.youtube.com/channel/UCulo65wuUaYPmMCKoNMF4Mw) | 
 <!--
-| []() | []() | 
 | []() | []() | 
 | []() | []() | 
 | []() | []() | 
