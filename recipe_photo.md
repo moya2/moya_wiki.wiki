@@ -240,6 +240,9 @@
 | 豚汁 | 冷凍の具材を買っています。材料それぞれを用意するほど頑張れないので。。たくさんの具材のおかげでお味噌汁だけでいっぺんに栄養をとれるので週1で作っていた時期もありました。 |
 | 焼きそば | カット野菜＋麺＋ソース＋豚こま肉を買えば作れます。1〜2週間に1回のペースで作ることもあります。簡単な上に安い。フライパンひとつで終わる。野菜たくさん。最高です。 |
 | ぶり大根 | 炊飯器で作れるので材料をいれて放置。切り身と大根があればできるので、何度も作ってます。 |
+| カボチャのシチュー | 市販のルーでシチューを作ったときに、カボチャをいれたら綺麗な色になりました。 |
+| ひじきの煮物 | レシピはありません。横着して白だしと醤油少々で煮たら味が薄くなってしまいました。。 |
+| 川魚の炊き込みご飯 | 枝豆をいれましたが失敗でした。まず茶豆だったことと、一緒に炊くと色がかなり変わってしまいました。彩りを考えていれてみたので残念。今度試すときは魚をほぐして混ぜる時に一緒にいれます。 |
 
 <p>
 <a href="https://user-images.githubusercontent.com/63238642/158406268-eff62ede-5207-4c25-9a75-9cf6c88516ca.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158406268-eff62ede-5207-4c25-9a75-9cf6c88516ca.jpeg" width="32%"></a>
@@ -248,6 +251,9 @@
 <a href="https://user-images.githubusercontent.com/63238642/158406288-6d99ed6c-3a46-44bd-8445-b905d9e4fa02.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158406288-6d99ed6c-3a46-44bd-8445-b905d9e4fa02.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/158406298-d744cd49-5f16-4ea1-9571-77920da5af3f.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158406298-d744cd49-5f16-4ea1-9571-77920da5af3f.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/158406301-77d74536-b48a-43fc-a555-d606bd287f89.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158406301-77d74536-b48a-43fc-a555-d606bd287f89.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158724090-9e3c7254-ceaf-42a7-ad74-afc2bd54bc10.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724090-9e3c7254-ceaf-42a7-ad74-afc2bd54bc10.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158724183-6cfeef2a-ae78-4403-a22e-7f6080322d12.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724183-6cfeef2a-ae78-4403-a22e-7f6080322d12.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/158724619-a3054c23-415e-4d9c-a433-33fa6379677b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724619-a3054c23-415e-4d9c-a433-33fa6379677b.jpeg" width="32%"></a>
 </p>
 
 ---
