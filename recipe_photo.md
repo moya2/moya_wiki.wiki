@@ -280,6 +280,7 @@
 | カボチャのシチュー | 市販のルーでシチューを作ったときに、カボチャをいれたら綺麗な色になりました。具材はカボチャ、ぶなしめじ、ベーコン、ブロッコリー、たまねぎ、スパム。 |
 | ひじきの煮物 | レシピはありません。横着して白だしと醤油少々で煮たら味が薄くなってしまいました。。 |
 | 川魚の炊き込みご飯 | 枝豆をいれましたが失敗でした。まず茶豆だったことと、一緒に炊くと色がかなり変わってしまいました。彩りを考えていれてみたので残念。今度試すときは魚をほぐして混ぜる時に一緒にいれます。 |
+| シチュー | 市販のルーで作っただけです。 |
 
 <p>
 <a href="https://user-images.githubusercontent.com/63238642/158406268-eff62ede-5207-4c25-9a75-9cf6c88516ca.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158406268-eff62ede-5207-4c25-9a75-9cf6c88516ca.jpeg" width="32%"></a>
@@ -291,7 +292,9 @@
 <a href="https://user-images.githubusercontent.com/63238642/158724090-9e3c7254-ceaf-42a7-ad74-afc2bd54bc10.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724090-9e3c7254-ceaf-42a7-ad74-afc2bd54bc10.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/158724183-6cfeef2a-ae78-4403-a22e-7f6080322d12.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724183-6cfeef2a-ae78-4403-a22e-7f6080322d12.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/158724619-a3054c23-415e-4d9c-a433-33fa6379677b.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158724619-a3054c23-415e-4d9c-a433-33fa6379677b.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/160246472-79477e61-4c2b-4bf6-8f97-3e2b196328dc.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160246472-79477e61-4c2b-4bf6-8f97-3e2b196328dc.jpeg" width="32%"></a>
 </p>
+
 
 ---
 
