@@ -3,8 +3,7 @@
 ## はじめに
 
 このWikiはもやし（ [@moya_moya_ch](https://twitter.com/moya_moya_ch) ）がよく作っている料理のブックマークです。
-
-ネットにない、自分独自で作っているメニューもメモしています。
+※アフィリエイトリンクの場合もあります
 
 ## ブクマしたレシピ一覧
 
@@ -47,6 +46,8 @@
 | [トマトのしらす大葉和え](https://cookien.com/recipe/21054/) | [つくおき](https://cookien.com/) | 
 | [水菜とベーコンのサラダ](https://www.kurashiru.com/recipes/789a774e-3243-4dce-9945-8109a9ba0859) | [クラシル](https://www.kurashiru.com/) | 
 | [川魚の炊き込みご飯](https://www.youtube.com/embed/OH-zu6h6h9I?rel=0) | [カエルおじさんのホビーチャンネル（YouTube）](https://www.youtube.com/channel/UCulo65wuUaYPmMCKoNMF4Mw) | 
+| [油揚げのいなり煮](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | [かんたん便利な作りおきレシピ　お弁当、朝ごはん、遅ごはん、おつまみに大庭英子](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | 
+| []() | []() | 
 <!--
 | []() | []() | 
 | []() | []() | 
