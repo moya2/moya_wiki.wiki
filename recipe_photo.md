@@ -17,9 +17,9 @@
 | 料理名（１） | 料理名（２） | 料理名（３） |
 |-----|-----|-----|
 | [スパニッシュオムレツ](#スパニッシュオムレツ) | [フレンチトースト](#フレンチトースト) | [ごちゃまぜ](#ごちゃまぜ) |
-| [ミートソース](#ミートソース) | [フライパンで餃子](#フライパンで餃子) | [](#) |
-| [鶏肉とレンコンの味噌炒め](#鶏肉とレンコンの味噌炒め) | [茄子の肉巻き](#茄子の肉巻き) | [](#) |
-| [片栗粉でクリームパスタ](#片栗粉でクリームパスタ) | [豚丼](#豚丼) | [](#) |
+| [ミートソース](#ミートソース) | [フライパンで餃子](#フライパンで餃子) | [油揚げのいなり煮](#油揚げのいなり煮) |
+| [鶏肉とレンコンの味噌炒め](#鶏肉とレンコンの味噌炒め) | [茄子の肉巻き](#茄子の肉巻き) | [角切りジャーマンポテト](#角切りジャーマンポテト) |
+| [片栗粉でクリームパスタ](#片栗粉でクリームパスタ) | [豚丼](#豚丼) | [きなこのパウンドケーキ](#きなこのパウンドケーキ) |
 | [炊飯器でピラフ](#炊飯器でピラフ) | [ネギと鶏肉の鍋](#ネギと鶏肉の鍋) | [](#) |
 | [餃子の皮でつくるピザ](#餃子の皮でつくるピザ) | [冷やし中華](#冷やし中華) | [](#) |
 | [手羽元の煮物](#手羽元の煮物) | [キーマカレー](#キーマカレー) | [](#) |
@@ -228,6 +228,35 @@
 <a href="https://user-images.githubusercontent.com/63238642/158390815-059ff083-07bb-4a8b-8318-8e510823e614.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158390815-059ff083-07bb-4a8b-8318-8e510823e614.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/158390818-81cee1aa-8480-4615-b443-ff9df1af8c23.jpeg"><img src="https://user-images.githubusercontent.com/63238642/158390818-81cee1aa-8480-4615-b443-ff9df1af8c23.jpeg" width="32%"></a>
 </p>
+
+---
+
+### 油揚げのいなり煮
+
+レシピでは油揚げ12枚ですが、わたしは2枚で作ってしまい（余り物消化目的だったので…）、出来上がったものはかなりしょっぱかったです。。油揚げはきつねうどんで食べました。市販の温玉をいれてみたのですが、普通のゆで卵にすればよかったなあと思いました。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/160245533-610e1755-f6e4-4942-999a-d80ec454307d.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160245533-610e1755-f6e4-4942-999a-d80ec454307d.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/160245537-7c936b32-9e4b-43ed-9f52-19c945f5c009.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160245537-7c936b32-9e4b-43ed-9f52-19c945f5c009.jpeg" width="32%"></a>
+</p>
+
+---
+
+### 角切りジャーマンポテト
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/160245649-16a435ac-1eab-4aa1-885e-432919295064.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160245649-16a435ac-1eab-4aa1-885e-432919295064.jpeg" width="32%"></a>
+</p>
+
+---
+
+### きなこのパウンドケーキ
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/160245688-b529f1a0-9608-4cf7-91f2-ee3a23623c1a.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160245688-b529f1a0-9608-4cf7-91f2-ee3a23623c1a.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/160245691-03f6ff2d-8199-4215-be24-1444ef018c05.jpeg"><img src="https://user-images.githubusercontent.com/63238642/160245691-03f6ff2d-8199-4215-be24-1444ef018c05.jpeg" width="32%"></a>
+</p>
+
 
 ---
 
