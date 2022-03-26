@@ -28,7 +28,7 @@
 
 ## 1回は作ったレシピ一覧
 
-| 料理名 | サイト・サービス名 |
+| 料理名 | サイト・サービス・書籍 |
 |-----|-----|
 | [ほうれん草のスパニッシュオムレツ](https://www.kurashiru.com/recipes/e622260b-ed49-4df1-b15e-6a2a792be218)  | [クラシル](https://www.kurashiru.com/) |
 | [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
@@ -46,8 +46,9 @@
 | [トマトのしらす大葉和え](https://cookien.com/recipe/21054/) | [つくおき](https://cookien.com/) | 
 | [水菜とベーコンのサラダ](https://www.kurashiru.com/recipes/789a774e-3243-4dce-9945-8109a9ba0859) | [クラシル](https://www.kurashiru.com/) | 
 | [川魚の炊き込みご飯](https://www.youtube.com/embed/OH-zu6h6h9I?rel=0) | [カエルおじさんのホビーチャンネル（YouTube）](https://www.youtube.com/channel/UCulo65wuUaYPmMCKoNMF4Mw) | 
-| [油揚げのいなり煮](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | [かんたん便利な作りおきレシピ　お弁当、朝ごはん、遅ごはん、おつまみに大庭英子](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | 
-| []() | []() | 
+| [油揚げのいなり煮](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | [かんたん便利な作りおきレシピ　お弁当、朝ごはん、遅ごはん、おつまみに（大庭英子）](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | 
+| [角切りジャーマンポテト](https://cookien.com/recipe/10472/) | [つくおき](https://cookien.com/) | 
+| [きなこのパウンドケーキ](https://cookpad.com/recipe/839873) | [クックパッド](https://cookpad.com/) | 
 <!--
 | []() | []() | 
 | []() | []() | 
