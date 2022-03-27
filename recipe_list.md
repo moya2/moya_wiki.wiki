@@ -49,6 +49,7 @@
 | [油揚げのいなり煮](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | [かんたん便利な作りおきレシピ　お弁当、朝ごはん、遅ごはん、おつまみに（大庭英子）](https://books.rakuten.co.jp/rb/6690215/?scid=af_pc_etc&sc2id=af_101_0_0) | 
 | [角切りジャーマンポテト](https://cookien.com/recipe/10472/) | [つくおき](https://cookien.com/) | 
 | [きなこのパウンドケーキ](https://cookpad.com/recipe/839873) | [クックパッド](https://cookpad.com/) | 
+| [豚バラ肉と白菜のうま煮](https://cookien.com/recipe/9241/) | [つくおき](https://cookien.com/) | 
 <!--
 | []() | []() | 
 | []() | []() | 
