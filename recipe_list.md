@@ -52,6 +52,9 @@
 | [豚バラ肉と白菜のうま煮](https://cookien.com/recipe/9241/) | [つくおき](https://cookien.com/) | 
 | [水菜の塩もみ](https://cookien.com/recipe/7163/) | [つくおき](https://cookien.com/) | 
 | [豆腐と残りご飯でチャーハン](https://cookpad.com/recipe/3018399) | [クックパッド](https://cookpad.com/) | 
+| [しらすと新たまねぎのオープンオムレツ](https://cookien.com/recipe/10111/) | [つくおき](https://cookien.com/) | 
+| [豆腐と鶏肉のヘルシー和風ハンバーグ](https://cookien.com/recipe/9054/) | [つくおき](https://cookien.com/) | 
+| []() | []() | 
 <!--
 | []() | []() | 
 | []() | []() | 
