@@ -51,6 +51,7 @@
 | [きなこのパウンドケーキ](https://cookpad.com/recipe/839873) | [クックパッド](https://cookpad.com/) | 
 | [豚バラ肉と白菜のうま煮](https://cookien.com/recipe/9241/) | [つくおき](https://cookien.com/) | 
 | [水菜の塩もみ](https://cookien.com/recipe/7163/) | [つくおき](https://cookien.com/) | 
+| [豆腐と残りご飯でチャーハン](https://cookpad.com/recipe/3018399) | [クックパッド](https://cookpad.com/) | 
 <!--
 | []() | []() | 
 | []() | []() | 
