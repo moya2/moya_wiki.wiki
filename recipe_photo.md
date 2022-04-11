@@ -23,7 +23,8 @@
 | [炊飯器でピラフ](#炊飯器でピラフ) | [ネギと鶏肉の鍋](#ネギと鶏肉の鍋) | [豚バラ肉と白菜のうま煮](#豚バラ肉と白菜のうま煮) |
 | [餃子の皮でつくるピザ](#餃子の皮でつくるピザ) | [冷やし中華](#冷やし中華) | [水菜の塩揉み](#水菜の塩揉み) |
 | [手羽元の煮物](#手羽元の煮物) | [キーマカレー](#キーマカレー) | [ミックスビーンズとレンコンのごまサラダ](#ミックスビーンズとレンコンのごまサラダ) |
-| [豆腐と鶏肉のヘルシー和風ハンバーグ](#豆腐と鶏肉のヘルシー和風ハンバーグ) | [しらすと新たまねぎのオーブンオムレツ](#しらすと新たまねぎのオーブンオムレツ) | [](#) |
+| [豆腐と鶏肉のヘルシー和風ハンバーグ](#豆腐と鶏肉のヘルシー和風ハンバーグ) | [しらすと新たまねぎのオーブンオムレツ](#しらすと新たまねぎのオーブンオムレツ) | [さつまいものおかか煮](#さつまいものおかか煮) |
+| [ブロッコリーとえびと豆腐のほんわかあんかけ](#ブロッコリーとえびと豆腐のほんわかあんかけ) | [チンゲン菜入りスープ](#チンゲン菜入りスープ) | [](#) |
 
 <!--
 | [](#) | [](#) | [](#) |
@@ -331,6 +332,42 @@
 <a href="https://user-images.githubusercontent.com/63238642/162759071-b783b52f-c950-4f5b-8982-4fe1cef8cf0e.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162759071-b783b52f-c950-4f5b-8982-4fe1cef8cf0e.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/162759078-15e8a925-d8e6-45c8-959f-f24b66073213.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162759078-15e8a925-d8e6-45c8-959f-f24b66073213.jpeg" width="32%"></a>
 <a href="https://user-images.githubusercontent.com/63238642/162759082-2f7b51d6-ab55-430e-96ac-097ab6f78963.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162759082-2f7b51d6-ab55-430e-96ac-097ab6f78963.jpeg" width="32%"></a>
+</p>
+
+---
+
+### さつまいものおかか煮
+
+レシピ通りに作りました。「水がかぶるくらい」の適正量がわからずに調理をしました。落し蓋にはアルミホイルを使っていますが、つゆがかぶって落し蓋が沈んでしまいました（写真では水分がやや減ったあと）。ながく煮込んだせいか、IHコンロが一度自動で止まりました（笑）さらに少し見ないうちに焦げ付いてました。重曹のおかげで綺麗にとれました。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/162773125-c53220cb-9fa1-4bf3-8297-d75879ff67f6.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162773125-c53220cb-9fa1-4bf3-8297-d75879ff67f6.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/162773139-99aeba35-d76c-456b-9499-f4d51083f1d2.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162773139-99aeba35-d76c-456b-9499-f4d51083f1d2.jpeg" width="32%"></a>
+<a href="https://user-images.githubusercontent.com/63238642/162773144-c40b3b6d-1d9f-4037-b830-606af55fa567.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162773144-c40b3b6d-1d9f-4037-b830-606af55fa567.jpeg" width="32%"></a>
+</p>
+
+---
+
+### チンゲン菜入りスープ
+
+あまりレシピ通りには作ってません。。勝手に色々と代用しています。
+
+・コーン→レンコン、大豆で代用。レンコンを煮る時間が少なくてシャキシャキしすぎて違和感がありました。大豆はホクホクになりました。
+
+・調味料→鶏がらスープの素を小さじ2ほど入れたのですが、全然味がなくて、ウェイパーを2cmほどいれました。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/162774860-6e84f103-519b-4961-8349-ed7dee9050d3.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162774860-6e84f103-519b-4961-8349-ed7dee9050d3.jpeg" width="32%"></a>
+</p>
+
+---
+
+### ブロッコリーとえびと豆腐のほんわかあんかけ
+
+ブロッコリー、えびは冷凍を使いました。とろみづけの片栗粉は分量がなかったので、クックパッドでみた1：3の割合にしました。正しいレシピは1:2なのですが、わたしは1:3のほうが使いやかったです。
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/162775568-527410ac-4f4e-4648-a853-05bc994ddaef.jpeg"><img src="https://user-images.githubusercontent.com/63238642/162775568-527410ac-4f4e-4648-a853-05bc994ddaef.jpeg" width="32%"></a>
 </p>
 
 ---
