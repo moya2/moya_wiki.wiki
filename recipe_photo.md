@@ -441,6 +441,17 @@
 <a href="https://user-images.githubusercontent.com/63238642/158199319-44059dc1-d3d7-4395-9efe-f204229e1c3c.png"><img src="https://user-images.githubusercontent.com/63238642/158199319-44059dc1-d3d7-4395-9efe-f204229e1c3c.png" width="32%"></a>
 </p>
 
+### じゃがいも
+
+じゃがいもの冷凍保存はマッシュ状にするのが正解だそうです。以下の写真はその知識がないときのものです。
+失敗したときのブログ記事があります。目次欄の「教訓」を選択して記事の終わりの方に移動して読んでみてください。
+
+[作り置き（2種）と晩ご飯 | もやライフ](https://moya-life.com/archives/11)
+
+<p>
+<a href="https://user-images.githubusercontent.com/63238642/163928711-255ff467-174c-4b8c-9435-b0b1d04ed25e.jpeg"><img src="https://user-images.githubusercontent.com/63238642/163928711-255ff467-174c-4b8c-9435-b0b1d04ed25e.jpeg" width="32%"></a>
+　</p>
+
 ### ごちゃまぜ
 
 ニンジン、アスパラ、しめじをジップロックにまとめたり、油揚げをビニール袋にいれたり、ひき肉の量をメモしてラップをしたりしました。
