@@ -12,7 +12,6 @@
 | [ちゃんぽん](https://ameblo.jp/syunkon/entry-12591917416.html)  | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
 | [パスタを茹でる](https://twitter.com/syunkon0507/status/1127166630981562368)  |  [山本ゆりさんのTwitter](https://twitter.com/syunkon0507/)  |
 | [キーマカレー](https://ameblo.jp/syunkon/entry-11544326840.html) | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
-| [餃子の皮でピザ](https://ameblo.jp/syunkon/entry-12592883212.html) | [含み笑いのカフェごはん『syunkon』](https://ameblo.jp/syunkon/)  |
 | [豚バラ大根](https://mariegohan.com/16775) | [つくりおき食堂](https://mariegohan.com/) |
 | [カルボナーラ](https://mariegohan.com/10941) | [つくりおき食堂](https://mariegohan.com/) |
 | [豚丼](https://mariegohan.com/10373) | [つくりおき食堂](https://mariegohan.com/) |
@@ -22,8 +21,6 @@
 | [白菜とちくわの煮物](https://www.kurashiru.com/recipes/c9899d55-f64d-4d40-a121-12215e0d401d) | [クラシル](https://www.kurashiru.com/) |
 | [白菜とさつまいもの豆乳クリームシチュー](https://www.kurashiru.com/recipes/4b3ae623-83bf-4454-b09e-3804a56acf49) | [クラシル](https://www.kurashiru.com/) |
 | [さつまあげと大根の煮物](https://www.kurashiru.com/recipes/cd674f24-2527-4f38-8486-a50438e2b1c6) | [クラシル](https://www.kurashiru.com/) |
-| [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
-| [片栗粉でクリームパスタ](https://cookpad.com/recipe/2918704) | [クックパッド](https://cookpad.com/) |
 | [鶏胸肉を柔らかくする](https://cookpad.com/recipe/5735112) | [クックパッド](https://cookpad.com/) |
 | [失敗しない水溶き片栗粉とろみの付け方☆](https://cookpad.com/recipe/810938?psm_fnr=1)|[クックパッド](https://cookpad.com/)|
 | [クロックムッシュ](https://www.kurashiru.com/recipes/6e062360-9e0a-4174-9ad2-6ef0913bf0ff) | [クラシル](https://www.kurashiru.com/) | 
@@ -37,11 +34,9 @@
 | 料理名 | サイト・サービス・書籍 |
 |-----|-----|
 | [ほうれん草のスパニッシュオムレツ](https://www.kurashiru.com/recipes/e622260b-ed49-4df1-b15e-6a2a792be218)  | [クラシル](https://www.kurashiru.com/) |
-| [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
 | [自宅で簡単ミートソース](https://www.kurashiru.com/recipes/0c0c4f70-b739-4c1d-b03b-90075467e493)  | [クラシル](https://www.kurashiru.com/) |
 | [フライパンで餃子](https://www.kurashiru.com/recipes/1af9bf23-cb65-4b00-a369-f02c4cce32ef)  | [クラシル](https://www.kurashiru.com/) |
 | [フレンチトースト](https://www.kurashiru.com/recipes/7cf14133-efa1-4835-b425-ce3fd8520c55)  | [クラシル](https://www.kurashiru.com/) |
-| [ミートソース](https://www.kurashiru.com/recipes/0c0c4f70-b739-4c1d-b03b-90075467e493)  | [クラシル](https://www.kurashiru.com/) |
 | [ナスの肉巻き](https://www.seiyu.co.jp/campaign/wlv/recipe/eggplant2/)  | [西友 世界一嫌われるレストラン<br>WE LOVE VEGETABLES SEIYU](https://www.seiyu.co.jp/campaign/wlv/?anchor=about) |
 | [片栗粉でクリームパスタ](https://cookpad.com/recipe/2918704)  | [クックパッド](https://cookpad.com/) |
 | [豚丼](https://www.kurashiru.com/recipes/0eaafc63-1bfa-4dce-b926-1df8e97472c8)  | [クラシル](https://www.kurashiru.com/) |
